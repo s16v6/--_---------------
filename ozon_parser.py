@@ -1,15 +1,12 @@
 import json
 import time
 import re
+import sys
 from datetime import datetime
 from typing import Dict, Any
 
-try:
-    import undetected_chromedriver as uc
-    from bs4 import BeautifulSoup
-except ImportError:
-    print("Пожалуйста, установите зависимости: pip install -r requirements.txt")
-    exit(1)
+import undetected_chromedriver as uc
+from bs4 import BeautifulSoup
 
 def parse_ozon_search(query: str, sku: str) -> Dict[str, Any]:
     """
